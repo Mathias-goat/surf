@@ -1,0 +1,17 @@
+{
+  "name": "Rivage Vivant",
+  "short_name": "Rivage Vivant",
+  "description": "Spots de surf recensés dans OpenStreetMap, avec les prévisions de houle et de vent.",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#1F4E5F",
+  "background_color": "#BFD8D0",
+  "icons": [
+    {"src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

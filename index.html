@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Liste des seules adresses extérieures autorisées : jsDelivr (la bibliothèque de carte),
+     OpenStreetMap (les images de la carte) et Open-Meteo (la météo). Tout nouvel
+     appel vers un autre service doit être ajouté ici, sinon le navigateur le bloque. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org https://cdn.jsdelivr.net; connect-src 'self' https://api.open-meteo.com https://marine-api.open-meteo.com; object-src 'none'; base-uri 'self'">
+<title>Rivage Vivant</title>
+<meta name="description" content="Spots de surf recensés dans OpenStreetMap, prévisions de houle et de vent d’Open-Meteo, sessions enregistrées sur votre appareil.">
+<meta name="application-name" content="Rivage Vivant">
+<meta name="apple-mobile-web-app-title" content="Rivage Vivant">
+<meta name="theme-color" content="#1F4E5F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-ecran="spots">
+<header>
+  <h1>Rivage Vivant</h1>
+  <button type="button" id="bouton-apropos" class="discret">À propos</button>
+</header>
+<main>
+  <section id="zone-carte" aria-label="Carte des spots">
+    <div id="carte"></div>
+    <p id="carte-absente" class="alerte" hidden>La carte n’a pas pu être chargée. La liste des spots reste utilisable.</p>
+  </section>
+  <section id="panneau"></section>
+</main>
+<nav id="menu" aria-label="Menu principal"></nav>
+<noscript><p class="alerte">Cette application a besoin de JavaScript.</p></noscript>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script src="meteo.js"></script>
+<script src="session.js"></script>
+<script src="reseau.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
